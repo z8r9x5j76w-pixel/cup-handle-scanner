@@ -1,0 +1,127 @@
+# ══════════════════════════════════════════════════════
+# CUP & HANDLE SCANNER — Universe
+# QuantGaps Research
+# File: cup_handle_tickers.txt
+# ══════════════════════════════════════════════════════
+# This file is READ by cup_handle_scanner_v1.py
+# One ticker per line. Lines starting with # are ignored.
+# ══════════════════════════════════════════════════════
+
+# ── ETFs (broad market + sector) ──────────────────────
+SPY
+QQQ
+DIA
+IWM
+VTI
+VOO
+SMH
+XLF
+XLE
+XLK
+XLV
+XLI
+XLP
+XLY
+XLU
+
+# ── Mega-cap Tech ─────────────────────────────────────
+AAPL
+MSFT
+GOOGL
+AMZN
+NVDA
+META
+TSLA
+AVGO
+ADBE
+CRM
+NFLX
+AMD
+INTC
+ORCL
+CSCO
+QCOM
+TXN
+AMAT
+NOW
+TSM
+ASML
+KLAC
+LRCX
+NXPI
+ON
+MU
+
+# ── Financials ────────────────────────────────────────
+BRK-B
+JPM
+V
+MA
+GS
+MS
+BAC
+WFC
+BLK
+C
+
+# ── Healthcare & Pharma ───────────────────────────────
+UNH
+LLY
+TMO
+ISRG
+PFE
+JNJ
+BMY
+REGN
+VRTX
+MRNA
+ABBV
+MRK
+
+# ── Consumer ──────────────────────────────────────────
+HD
+COST
+PG
+KO
+PEP
+WMT
+DIS
+MCD
+NKE
+SBUX
+LOW
+TGT
+BKNG
+ABNB
+MDLZ
+PM
+BTI
+CL
+GIS
+KMB
+
+# ── Industrials / Energy ──────────────────────────────
+LIN
+NEE
+RTX
+HON
+CAT
+DE
+LMT
+BA
+SLB
+COP
+XOM
+CVX
+
+# ── High-growth / Speculative ─────────────────────────
+SHOP
+SNOW
+PLTR
+CRWD
+PANW
+ZS
+DDOG
+MDB
+COIN
+RIVN
