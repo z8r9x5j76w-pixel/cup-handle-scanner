@@ -359,7 +359,7 @@ with tab1:
             st.success(f"✅ {len(signals)} signal(s) found")
             df_sig = pd.DataFrame(signals)
             st.dataframe(
-                df_sig.style.background_gradient(subset=["Strength"], cmap="Greens"),
+                df_sig,
                 use_container_width=True,
                 hide_index=True,
             )
